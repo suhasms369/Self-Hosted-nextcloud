@@ -317,6 +317,5 @@ sudo systemctl restart systemd-journald
 
 ## 👤 Author
 
-**Suhas** — CS Engineering Student, BMSCE Bangalore
-Building toward Cloud/Security Ops roles.
-Domain: [syslk.space](https://syslk.space)
+**Suhas** — CSE Student, BMSCE Bangalore
+Contact: [suhas@syslk.space](suhas@syslk.space)
